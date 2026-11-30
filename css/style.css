@@ -41,31 +41,6 @@
 
 
 /* ----------------------------------------
-   Base
----------------------------------------- */
-
-body {
-  font-family: var(--font-ja);
-  font-size: var(--fz-body);
-  font-weight: var(--fw-regular);
-  line-height: var(--lh-body);
-}
-
-/* ----------------------------------------
-   Heading
----------------------------------------- */
-
-
-/* ----------------------------------------
-   English Font
----------------------------------------- */
-
-.heading__en {
-  font-family: var(--font-en);
-}
-
-
-/* ----------------------------------------
    02. Base
 ---------------------------------------- */
 
@@ -111,6 +86,14 @@ small {
 }
 p {
   font-size: var(--fz-body);
+}
+
+/* ----------------------------------------
+   English Font
+---------------------------------------- */
+
+.heading__en {
+  font-family: var(--font-en);
 }
 
 
@@ -180,9 +163,9 @@ main > section:not(.mainvisual),
 
 @media (max-width: 767px) {
   :root {
-    --font-size-h1: 2.5rem;    /* 40px */
-    --font-size-h2: 2rem;      /* 32px */
-    --font-size-h3: 1.5rem;    /* 24px */
+    --fz-h1: 2.5rem;    /* 40px */
+    --fz-h2: 2rem;      /* 32px */
+    --fz-h3: 1.5rem;    /* 24px */
 
     --container-gutter: 20px;
     --section-space: 64px;
