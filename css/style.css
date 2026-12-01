@@ -40,9 +40,7 @@
 }
 
 
-/* ----------------------------------------
-   02. Base
----------------------------------------- */
+/* -------- Base ---------- */
 
 html { 
   scroll-behavior: smooth;
@@ -62,9 +60,7 @@ body {
 }
 
 
-/* ----------------------------------------
-   03. Typography
----------------------------------------- */
+/* ---------- Typography ---------- */
 
 h1,
 h2,
@@ -88,18 +84,14 @@ p {
   font-size: var(--fz-body);
 }
 
-/* ----------------------------------------
-   English Font
----------------------------------------- */
+/* English Font */
 
 .heading__en {
   font-family: var(--font-en);
 }
 
 
-/* ----------------------------------------
-   04. Common Elements
----------------------------------------- */
+/* --------- Common Elements ----------- */
 
 a {
   color: inherit;
@@ -125,9 +117,7 @@ select {
 }
 
 
-/* ----------------------------------------
-   05. Section Foundation
----------------------------------------- */
+/* -------- Section Foundation ---------- */
 
 .section-inner {
   width: min(
@@ -157,32 +147,20 @@ main > section:not(.mainvisual),
 }
 
 
-/* ----------------------------------------
-   06. Responsive Tokens
----------------------------------------- */
-
-@media (max-width: 767px) {
-  :root {
-    --fz-h1: 2.5rem;    /* 40px */
-    --fz-h2: 2rem;      /* 32px */
-    --fz-h3: 1.5rem;    /* 24px */
-
-    --container-gutter: 20px;
-    --section-space: 64px;
-    --content-space: 32px;
-  }
-}
 
 
-/* ----------------------------------------
-   07. Reduced Motion
----------------------------------------- */
+
+/* --------- Reduced Motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 }
+/* -------↑↑↑↑ ここまで基本設定 ↑↑↑↑-------- */
+
+
+
 
 
 /* ----------- header ----------- */
@@ -229,4 +207,29 @@ main > section:not(.mainvisual),
 .global-nav__item:last-child {
   background-color: var(--color-accent);
   color: var(--color-base);
+}
+
+
+/* ------------- MV ------------ */
+
+.mainvisual {
+  width: 100vw;
+  height: 100vh;
+}
+
+.mainvisual__inner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 3.2rem;
+}
+
+.mainvisual__text {
+  width: 50%;
+  padding: 1.6rem;
+}
+
+.mainvisual__inner img {
+  width: 50%;
+  background-color: var(--color-main);
 }
