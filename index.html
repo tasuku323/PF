@@ -7,7 +7,7 @@
   <meta name="description" content="Webデザイン・フロントエンド制作のポートフォリオ。制作実績やスキルをご紹介します。">
   <title>Portfolio | Web Design & Front-end Development</title>
   <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/style02.css">
+  <link rel="stylesheet" href="css/style.css">
   <!-- <link rel="stylesheet" href="css/style.css"> -->
   <script src="js/main.js" defer></script>
   <!-- Google Fonts -->
@@ -48,8 +48,8 @@
     </div>
   </header>
 
-  <div class="wrapper">
-    <aside>
+  <main>
+    <div class="leftside">
       <section class="mainvisual">
         <div class="mainvisual__inner">
 
@@ -59,8 +59,8 @@
             </h1>
 
             <p class="mainvisual__lead">
-              デザインから実装まで。<br>
-              伝わるWebサイトをつくります。
+              「どう見せるか」から「どう動かすか」まで。<br>
+              考えることも、つくることも好きです。
             </p>
           </div>
         </div>
@@ -80,15 +80,15 @@
 
       </section>
 
-    </aside>
+    </div>
 
-    <main>
+    <div class="rightside">
 
 
 
-        <div class="mainvisual__image">
-          <img src="images/MVsannkou.png" alt="" class="mainvisual__image" width="960" height="800">
-        </div>
+      <div class="mainvisual__image">
+        <img src="images/MVsannkou.png" alt="" class="mainvisual__image" width="960" height="800">
+      </div>
 
 
 
@@ -117,7 +117,7 @@
                   </h3>
 
                   <p class="work-card__description">
-                    Web制作を効率化する、再利用可能なUI部品ライブラリ。
+                    Web制作を効率化する、再利用可能なUI部品ライブラリの制作です。
                   </p>
 
                   <ul class="work-card__tags" aria-label="使用技術">
@@ -133,8 +133,8 @@
             <li class="work-card">
               <a href="works/project-t.html" class="work-card__link">
 
-                <img src="images/site01samune.png" alt="" class="work-card__image" width="600"
-                  height="400" loading="lazy">
+                <img src="images/site01samune.png" alt="" class="work-card__image" width="600" height="400"
+                  loading="lazy">
 
                 <div class="work-card__body">
 
@@ -159,8 +159,8 @@
             <li class="work-card">
               <a href="works/project-t.html" class="work-card__link">
 
-                <img src="images/site01samune.png" alt="" class="work-card__image" width="600"
-                  height="400" loading="lazy">
+                <img src="images/site01samune.png" alt="" class="work-card__image" width="600" height="400"
+                  loading="lazy">
 
                 <div class="work-card__body">
 
@@ -169,7 +169,7 @@
                   </h3>
 
                   <p class="work-card__description">
-                    自主制作1作目。
+                    自主制作1作目。建設業のコーポレートサイトです。
                   </p>
 
                   <ul class="work-card__tags" aria-label="使用技術">
@@ -227,107 +227,136 @@
             <span class="heading__ja">使える技術・ツール</span>
           </h2>
 
+
           <ul class="section-content skill__grid">
 
+            <!-- HTML / CSS -->
             <li class="skill__item">
-
-              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="" loading="lazy">
-
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
               <div class="skill__body">
-
                 <h3 class="skill__title">HTML / CSS</h3>
-
                 <p class="skill__description">
-                  セマンティックなHTML設計と、
-                  レスポンシブ対応を含むCSS実装が可能です。
+                  セマンティックなHTML設計を意識したコーディング。
+                  CSS Grid・Flexboxを使ったレイアウトや、レスポンシブ対応が可能です。
                 </p>
-
               </div>
             </li>
+
+            <!-- JavaScript -->
             <li class="skill__item">
-
-              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="" loading="lazy">
-
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
               <div class="skill__body">
-
                 <h3 class="skill__title">JavaScript</h3>
-
                 <p class="skill__description">
-                  セマンティックなHTML設計と、
-                  レスポンシブ対応を含むCSS実装が可能です。
+                  DOM操作やイベント処理などの基礎を習得。
+                  アコーディオンなどの基本的なUI実装に取り組んでいます。
                 </p>
-
               </div>
             </li>
+
+            <!-- Figma -->
             <li class="skill__item">
-
-              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="" loading="lazy">
-
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
               <div class="skill__body">
-
                 <h3 class="skill__title">Figma</h3>
-
                 <p class="skill__description">
-                  セマンティックなHTML設計と、
-                  レスポンシブ対応を含むCSS実装が可能です。
+                  ワイヤーフレームやWebサイトのデザインカンプを制作。
+                  コンポーネントを意識したデザイン設計にも取り組んでいます。
                 </p>
-
               </div>
             </li>
+
+            <!-- Photoshop -->
             <li class="skill__item">
-
-              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="" loading="lazy">
-
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
               <div class="skill__body">
-
                 <h3 class="skill__title">Photoshop</h3>
-
                 <p class="skill__description">
-                  セマンティックなHTML設計と、
-                  レスポンシブ対応を含むCSS実装が可能です。
+                  写真の切り抜きや色調補正、画像の合成など、
+                  Webサイトで使用するビジュアルの加工・調整に対応できます。
                 </p>
-
               </div>
             </li>
+
+            <!-- Illustrator -->
             <li class="skill__item">
-
-              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="" loading="lazy">
-
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
               <div class="skill__body">
-
                 <h3 class="skill__title">Illustrator</h3>
-
                 <p class="skill__description">
-                  セマンティックなHTML設計と、
-                  レスポンシブ対応を含むCSS実装が可能です。
+                  ロゴやアイコンなどのグラフィック制作、
+                  ベクターデータの編集・調整に取り組んでいます。
                 </p>
-
               </div>
             </li>
+
+            <!-- Git / GitHub -->
             <li class="skill__item">
-
-              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="" loading="lazy">
-
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
               <div class="skill__body">
-
                 <h3 class="skill__title">Git / GitHub</h3>
-
                 <p class="skill__description">
-                  セマンティックなHTML設計と、
-                  レスポンシブ対応を含むCSS実装が可能です。
+                  コミットによる変更履歴の管理やリポジトリの操作、
+                  GitHub Pagesを利用したWebサイト公開が可能です。
                 </p>
-
               </div>
             </li>
 
-            <!-- 他のスキルも同じ構造で追加 -->
+            <!-- WordPress -->
+            <li class="skill__item">
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
+              <div class="skill__body">
+                <h3 class="skill__title">WordPress</h3>
+                <p class="skill__description">
+                  管理画面からの記事投稿やページ更新、
+                  既存コンテンツの編集など、基本的な運用に対応できます。
+                </p>
+              </div>
+            </li>
+
+            <!-- CMS -->
+            <li class="skill__item">
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
+              <div class="skill__body">
+                <h3 class="skill__title">CMS</h3>
+                <p class="skill__description">
+                  CMSを利用した既存サイトの修正業務を経験。
+                  HTML・CSSの調整や表示崩れの原因調査に対応しています。
+                </p>
+              </div>
+            </li>
+
+            <!-- Web Direction -->
+            <li class="skill__item">
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
+              <div class="skill__body">
+                <h3 class="skill__title">Web Direction</h3>
+                <p class="skill__description">
+                  サイトマップやページ構成、ワイヤーフレームの作成、
+                  デザイナーへの制作指示や納品前チェックを経験しています。
+                </p>
+              </div>
+            </li>
+
+            <!-- Writing -->
+            <li class="skill__item">
+              <img src="images/icon-skill.png" alt="" class="skill__icon" width="64" height="64" loading="lazy">
+              <div class="skill__body">
+                <h3 class="skill__title">Writing</h3>
+                <p class="skill__description">
+                  企業サイトの事業紹介や採用ページなど、
+                  ターゲットと目的に合わせたWebコンテンツの文章を作成できます。
+                </p>
+              </div>
+            </li>
 
           </ul>
+
         </div>
       </section>
 
-    </main>
-  </div>
+    </div>
+  </main>
 
 
   <footer class="footer">
