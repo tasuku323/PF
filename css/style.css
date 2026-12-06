@@ -220,7 +220,7 @@ section:not(.mainvisual),
 
 /* ----------- レイアウト ----------- */
 
-main {
+#top main {
     display: flex;
     margin-bottom: 48px;
 }
@@ -477,3 +477,5 @@ main {
 
 
 }
+
+
