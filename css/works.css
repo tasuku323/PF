@@ -1,0 +1,19 @@
+.mainvisual-under {
+    height: 50vh;
+    width: 100%;
+}
+
+.mainvisual-under__inner {
+    width: 100%;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+}
+
+.mainvisual-under__title {
+    font-size: clamp(6rem, 15vw, 13rem);
+}
+
+.mainvisual-under__lead {
+    margin-top: 1.6rem;
+}
