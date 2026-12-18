@@ -1,3 +1,14 @@
+section:not(.mainvisual-under) {
+    width: 100%;
+    margin-top: var(--section-space);
+}
+
+.section-inner {
+    max-width: 1440px;
+    margin-inline: auto;
+    padding: 0 16px;
+}
+
 .mainvisual-under {
     height: 50vh;
     width: 100%;
@@ -16,4 +27,9 @@
 
 .mainvisual-under__lead {
     margin-top: 1.6rem;
+}
+
+
+.heading {
+    font-size: var(--fz-h1);
 }
