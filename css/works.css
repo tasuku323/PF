@@ -32,4 +32,15 @@ section:not(.mainvisual-under) {
 
 .heading {
     font-size: var(--fz-h1);
+    text-align: left;
+}
+
+:is(.work-description, .strategy, .design) .section-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+:is(.work-description, .strategy, .design) .section-inner > * {
+    flex: 1;
 }
